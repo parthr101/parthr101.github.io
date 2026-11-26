@@ -1,0 +1,16 @@
+[
+    {
+        "school": "[Indiana University Bloomington](https://indiana.edu)",
+        "degree": "Master of Science",
+        "major": "Data Science",
+        "notes": "Related courses: Computer Vision, Applied Machine Learning, AI, Statistics, Applied Algorithms",
+        "range": "2023"
+    },
+    {
+        "school": "[Manipal University Jaipur](https://jaipur.manipal.edu)",
+        "degree": "Bachelor of Technology",
+        "major": "Mechanical Engineering",
+        "notes": "",
+        "range": "2019"
+    }
+]

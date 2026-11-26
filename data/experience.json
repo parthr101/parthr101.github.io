@@ -1,0 +1,20 @@
+[
+    {
+        "role": "Data Engineer",
+        "company": "[Jefferies](https://www.jefferies.com)",
+        "summary": "- Extended a metadata-driven Python ETL framework moving millions of daily records across Oracle, Snowflake, and flat files, adding wildcard-based bulk file ingestion and error handling across its TWS-scheduled job streams and upstream dependencies, cutting manual operational effort by ~50%.\n- Cut manual audit effort by 80% by building a Python-based data validation and observability service incorporating modular validation logic and real-time alerting for Kafka-synced Oracle and Snowflake datasets.\n- Built a rule-based anomaly detection solution in SQL to identify FO-BO trade discrepancies, reducing reconciliation latency by 50% and enhancing financial data integrity.\n- Eliminated the highest-volume recurring reconciliation break categories by conducting root cause analysis on millions of daily FO-BO trade records using window functions and complex CTEs to classify break drivers and optimize matching logic across settlement workflows.\n- Strengthened data governance and access control in a regulated financial environment by implementing Snowflake key-pair authentication integrated with HashiCorp Vault.",
+        "range": "April 2024 - Present"
+    },
+    {
+        "role": "Graduate Research Assistant, Biocomplexity Institute",
+        "company": "[Indiana University Bloomington](https://www.indiana.edu)",
+        "summary": "- Collaborated with ASU and Oregon National Primate Research Centre to design, train, and evaluate deep learning models for follicle classification and detection in ovarian histology images.\n- Engineered a labelled dataset of 10,000+ image patches (200x200 pixels) from whole-slide histology images, applying augmentation techniques (rotation, flipping, geometric transforms) to improve model generalization across unseen tissue samples.\n- Achieved 92.72% follicle classification accuracy by fine-tuning a ResNet34 CNN in PyTorch and deployed a sliding window inference pipeline to generate pixel-level prediction masks on high-resolution whole-slide images at production scale.",
+        "range": "May 2022 - June 2024"
+    },
+    {
+        "role": "Data Scientist",
+        "company": "Markytics.AI",
+        "summary": "- Automated customer engagement messaging workflows across a debt collection portfolio by building a Django + Twilio API chatbot, reducing manual outreach effort.\n- Prioritized high-risk debt accounts for targeted follow-up by developing an NLP-based sentiment classification pipeline in Python to analyse customer response data.\n- Delivered self-serve sales analytics reporting for non-technical stakeholders by designing interactive Power BI dashboards with dynamic URL-based filtering, enabling business teams to explore client sales distribution without analyst support.",
+        "range": "March 2020 - May 2021"
+    }
+]

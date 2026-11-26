@@ -1,0 +1,32 @@
+[
+  {
+      "grouping": "Languages",
+      "skills": [
+        "Python", "SQL", "Java", "C/C++"
+    ]
+  },
+  {
+      "grouping": "Data Engineering",
+      "skills": [
+        "ETL/ELT pipelines", "Batch scheduling & orchestration", "Data modelling", "Data validation", "Bulk file ingestion"
+    ]
+  },
+  {
+      "grouping": "Databases & Cloud",
+      "skills": [
+        "Snowflake", "Oracle", "PostgreSQL", "AWS", "Google Cloud Platform"
+      ]
+  },
+  {
+      "grouping": "ML & AI",
+      "skills": [
+        "PyTorch", "TensorFlow", "Scikit-learn", "Computer Vision"
+    ]
+  },
+  {
+      "grouping": "Tools",
+      "skills": [
+        "Git", "Django", "HashiCorp Vault", "Power BI"
+      ]
+  }
+]

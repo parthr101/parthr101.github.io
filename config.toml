@@ -1,0 +1,31 @@
+title = "Parth Rao"
+baseURL = "https://parthr164.github.io/"
+theme = "hugo-resume"
+languageCode = "en-us"
+PygmentsCodeFences = true
+PygmentsCodeFencesGuessSyntax = true
+PygmentsStyle = "monokai"
+enableGitInfo = false
+defaultContentLanguage = "en"
+
+[params]
+address = "Bengaluru, India"
+email = "parthr.rao@gmail.com"
+favicon = "/favicon.ico"
+firstName = "Parth"
+lastName = "Rao"
+profileImage = "img/avatar.png"
+showQr = false
+showContact = false
+showBoards = false
+showCertifications = false
+showSocializations = true
+sections = ["experience", "education", "skills", "creations", "blog"]
+
+[[params.handles]]
+    name = "LinkedIn"
+    link = "https://www.linkedin.com/in/parth-rao/"
+
+[[params.handles]]
+    name = "GitHub"
+    link = "https://github.com/parthr164"

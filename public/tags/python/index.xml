@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Python on Parth Rao</title>
+		<link>http://localhost:1313/tags/python/</link>
+		<description>Recent content in Python on Parth Rao</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 15 Jan 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/python/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>AI-Powered Quiz Generation System</title>
+				<link>http://localhost:1313/projects/creations/ai-quiz-generation/</link>
+				<pubDate>Thu, 15 Jan 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/projects/creations/ai-quiz-generation/</guid>
+				<description>&lt;p&gt;An end-to-end LLM-driven pipeline using the OpenAI API for automated quiz generation from PDF documents, including text preprocessing, semantic chunking, and schema-validated structured output generation. Integrated into a Django web application with automated scoring, metadata logging, and reproducible artifact storage.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
